@@ -4,7 +4,9 @@ import { useRef, useEffect, useState } from "react";
 import { projectsData } from "@/lib/data";
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
-import ReactPlayer from "react-player";
+import dynamic from 'next/dynamic';
+
+const ReactPlayer = dynamic(() => import('react-player'), { ssr: false });
 
 type ProjectProps = {
   title: string;

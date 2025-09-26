@@ -41,7 +41,7 @@ export const experiencesData = [
     description: `Frontend and Backend Development: Proficient in JavaScript and TypeScript for building dynamic, responsive web and mobile applications using React, React Native, and modern frameworks. Created scalable, maintainable applications with reusable components and optimized performance across various devices and browsers.`,
 
     icon: React.createElement(LuGraduationCap),
-    // date: "2019",
+    date: "2019",
   },
   {
     title: "Ardent Pro",
@@ -50,7 +50,7 @@ export const experiencesData = [
       "I worked as a Front-End Developer at Ardent Pro, integrating interactive maps into their robust admin platform, debugging, solving technical issues, and later upskilling to a Full-Stack Developer."
 ,
     icon: React.createElement(CgWorkAlt),
-    // date: "2019 - 2021",
+    date: "2019 - 2021",
   },
  {
   title: "Full-Stack Developer",
